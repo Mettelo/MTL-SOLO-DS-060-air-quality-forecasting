@@ -2,7 +2,7 @@
 
 Participant: [complete]
 
-Master specification URL: https://github.com/Mettelo/MTL-IND-DS-010-air-quality-forecasting (record reviewed commit; use current canonical URL if renamed.)
+Master specification URL: https://github.com/Mettelo/MTL-SOLO-DS-060-air-quality-forecasting (record reviewed commit).
 
 Delivery repo/commit/tag/date: [complete] — final tag `v1.0-mettelo-submission`
 

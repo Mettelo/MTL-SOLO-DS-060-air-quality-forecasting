@@ -27,3 +27,8 @@ Do not commit bulk source data, model weights, secrets or personal information. 
 
 ## Source freeze and data quality checkpoint
 Read [source register](SOURCE_REGISTER.md) before acquisition. Record exact URI/version, bytes/hash, file/member name, observed schema/rows and licence notices. Complete field mapping and freeze project scope before analysis. The existing repository ZIP is preserved; compare it with source documentation and record actual archive/member hashes before using it.
+
+
+## Practical first steps
+
+Follow the [main README's dataset instructions](../README.md#2-start-here-get-the-data) and the [guided walkthrough](../project/GETTING_STARTED.md#milestone-1--first-working-session-3090-minutes-excluding-large-downloadsinstallation) for the exact publisher navigation, file selection and first inspection. Record observed source version before work. Provider-listed links may change; large downloads have not been executed as part of this specification update.
