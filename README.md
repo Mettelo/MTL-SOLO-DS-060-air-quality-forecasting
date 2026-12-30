@@ -1,4 +1,4 @@
-# MTL-SOLO-DS-010 — Air Quality Forecasting
+# MTL-SOLO-DS-060 — Air Quality Forecasting
 
 **Mettelo Solo Project** | Data Science / Machine Learning | Intermediate | 7–10 days | 1 participant
 
@@ -70,8 +70,12 @@ The core solution must be achievable without a required paid API, cloud subscrip
 - [Local build guide](project/LOCAL_BUILD_GUIDE.md)
 - [Data source register](data/SOURCE_REGISTER.md)
 
+## Repository identity
+
+Catalogue ID: `MTL-SOLO-DS-060`. Intended canonical repository name: `MTL-SOLO-DS-060-air-quality-forecasting`. Until the GitHub repository is renamed, its current URL remains valid.
+
 ## Solo submission
-This repository is the challenge specification. Create your own delivery repository named `MTL-SOLO-DS-010-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
+This repository is the challenge specification. Create your own delivery repository named `MTL-SOLO-DS-060-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
 
 ## Scope boundary
 No live sensor deployment, health advice, citywide forecasts or production alerting; one station and horizon only.

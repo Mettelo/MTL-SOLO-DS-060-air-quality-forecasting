@@ -1,6 +1,6 @@
 # Submission Guide
 
-1. Create an independent repository named `MTL-SOLO-DS-010-<your-handle>` or equivalent. This challenge repository remains the specification.
+1. Create an independent repository named `MTL-SOLO-DS-060-<your-handle>` or equivalent. This challenge repository remains the specification.
 2. Obtain the documented data, record provenance and complete the core brief. Use the [repository standard](../project/REPOSITORY_STRUCTURE.md).
 3. Link deliverables and evidence in [final submission](FINAL_SUBMISSION.md); include editable artefact or runnable code as appropriate, setup instructions, validation and decision recommendation.
 4. Check every [acceptance criterion](../project/ACCEPTANCE_CRITERIA.md), record any exception or limitation, remove credentials and large source files.

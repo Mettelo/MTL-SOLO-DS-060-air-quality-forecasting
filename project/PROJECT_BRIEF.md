@@ -1,4 +1,4 @@
-# Project Brief — MTL-SOLO-DS-010
+# Project Brief — MTL-SOLO-DS-060
 
 ## 1. Business context
 An air-quality monitoring team wants to investigate whether historical readings can provide a useful next-hour PM2.5 forecast. The aim is prioritisation for monitoring, not issuing health warnings.
