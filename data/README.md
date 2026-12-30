@@ -1,5 +1,8 @@
 # Data Sources and Acquisition
 
+**Start with [Download and access guide](DOWNLOAD_GUIDE.md).** It contains direct/alternative source links and the data readiness gate.
+
+
 ## Required dataset
 **UCI Beijing Multi-Site Air-Quality Data, ID 501 (hourly station observations)**
 

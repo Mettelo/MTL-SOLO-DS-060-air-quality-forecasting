@@ -14,6 +14,13 @@ This is a bounded, simulated professional assignment using published data. You a
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [UCI ZIP](https://archive.ics.uci.edu/static/public/501/beijing%2Bmulti%2Bsite%2Bair%2Bquality%2Bdata.zip)
+- [UCI data card and downloader](https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data)
+
+
+
 **Dataset:** [UCI Beijing Multi-Site Air-Quality Data, ID 501 (hourly station observations)](https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data).
 
 1. Open the [UCI Beijing Multi-Site Air-Quality dataset](https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data). Read the variable definitions and historical coverage.
