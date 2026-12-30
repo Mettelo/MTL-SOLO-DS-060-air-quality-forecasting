@@ -23,3 +23,7 @@ For CC BY 4.0 information see https://creativecommons.org/licenses/by/4.0/. For 
 
 ## Data handling
 Do not commit bulk source data, model weights, secrets or personal information. Record acquisition and transformation commands. Preserve source codes and note missingness, revisions, measurement definition, sampling and limitations. A small derived aggregate may be included if licence and privacy checks permit it.
+
+
+## Source freeze and data quality checkpoint
+Read [source register](SOURCE_REGISTER.md) before acquisition. Record exact URI/version, bytes/hash, file/member name, observed schema/rows and licence notices. Complete field mapping and freeze project scope before analysis. The existing repository ZIP is preserved; compare it with source documentation and record actual archive/member hashes before using it.

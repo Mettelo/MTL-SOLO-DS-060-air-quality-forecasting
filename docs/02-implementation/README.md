@@ -1,14 +1,7 @@
-# Implementation
+# Implementation and output contract
 
-## Your required work
-Define next-hour target and lag features (current/previous observed values, past-only rolling means; current weather optional); verify feature timestamps precede target.
+`analysis/pm25_forecast.ipynb` or equivalent scripts — preprocessing, persistence, trained regression and reproducible run.
 
-Chronological train/validation/test split; implement persistence baseline (next = most recent PM2.5), fit one regression model using training only; tune on validation.
+`evaluation/forecasts.csv`: station, issue_timestamp, target_timestamp, actual_pm25, persistence_prediction, model_prediction, abs_error_baseline, abs_error_model; target=issue+1h. `outputs/metrics.csv`: method, subset, n, mae_ug_m3, rmse_ug_m3.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
-
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+Record exact runnable commands or report refresh instructions, tested versions, inputs, method, output lineage and any deviations. All paths refer to the participant's delivery repository.

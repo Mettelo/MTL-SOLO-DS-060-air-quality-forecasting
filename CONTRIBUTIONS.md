@@ -1,4 +1,4 @@
-# Individual Contribution Evidence
+# Solo Contribution Evidence
 
 This is a single-person portfolio project. Do not present group work or an unmodified tutorial as individual original delivery.
 

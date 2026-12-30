@@ -1,12 +1,13 @@
-# Validation and evidence
+# Validation and assurance
 
-## Your required work
-Evaluate on identical observed test timestamps using MAE and RMSE in µg/m³, show predicted vs actual over a representative week and inspect performance during elevated concentrations with a declared threshold/quantile.
+Run all tests in [acceptance criteria](../../project/ACCEPTANCE_CRITERIA.md), complete `test_results.csv` with actual results, and attach independently calculated evidence. Record evaluator, timestamp, environment, defects and retests. Do not convert NOT RUN to PASS without proof.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
+| Test ID | Procedure | Expected observable result |
+|---|---|---|
+| T1 Hourly alignment | Check issue/target timestamps and known missing slots. | Target exactly one hour later; missing rows not silently shifted. |
+| T2 Leakage | Inspect feature timestamp maxima and preprocessing fit. | None later than issue time; no test-derived parameters. |
+| T3 Persistence | Independently check five baseline values against last observation at t. | Matches declared policy; missing handled consistently. |
+| T4 Metrics | Recompute MAE/RMSE on identical observed timestamps with independent formula. | Agrees within declared display precision; same n. |
+| T5 Rerun | From archive/member hash, frozen station/dates and split, re-run. | Same valid evaluation rows and deterministic metrics or documented model variation. |
 
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+Report K1–K4 per [success metrics](../../project/SUCCESS_METRICS.md).

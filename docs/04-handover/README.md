@@ -1,12 +1,7 @@
-# Technical/analytical handover
+# Sponsor decision and technical handover
 
-## Your required work
-Explain forecast error, missing observations, historical nature of dataset and whether monitored trial is justified. Do not present forecast as public health guidance.
+Decision: Decide whether the next-hour model improves sufficiently over persistence for a monitored station-specific trial; keep persistence if model fails. No public health warnings.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
+Write a 300–500 word sponsor memo with 3 measured findings, 2 next actions and one risk/unknown. Report target achievements and misses, recommend pilot/rework/retain where appropriate. Include practical runbook and known constraints.
 
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+`docs/04-handover/recommendation.md` — evidence-based decision with high-concentration error and scope limits.

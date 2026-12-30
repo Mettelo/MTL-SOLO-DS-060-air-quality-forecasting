@@ -1,7 +1,3 @@
-# Validation tests
+# Testing
 
-Implement or document checks with expected results, actual results and evidence paths:
-- Time index, forecast horizon, station and period stated; no future data leakage.
-- Persistence and model compared on identical labelled test timestamps; missing targets excluded transparently.
-- MAE/RMSE report units, test size and comparison; elevated-concentration errors reviewed.
-- Recommendations explicitly limited to historical station experiment, not deployed warnings.
+Execute T1–T5 defined in [acceptance criteria](../project/ACCEPTANCE_CRITERIA.md). Keep any synthetic logic fixtures explicitly labelled and separate from observed data. Record actual results in [test-results template](../docs/03-validation/test_results.csv), and include reproducible test code or independent checks as appropriate.
